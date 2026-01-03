@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Bestie! 💖</title>
+    <style>
+        :root {
+            --pink: #ff4d94;
+            --soft-pink: #fff0f6;
+            --heart-bg: url('https://www.transparenttextures.com/patterns/hearts.png');
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffdeeb;
+            background-image: var(--heart-bg);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Navigation */
+        nav {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+            position: sticky;
+            top: 10px;
+            z-index: 1000;
+        }
+
+        nav button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: var(--pink);
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        nav button:hover { background: var(--pink); color: white; transform: scale(1.05); }
+
+        /* Pages */
+        .page {
+            display: none;
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .active { display: block; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Page 1 Styles */
+        .hero { margin-top: 100px; }
+        .hero h1 { font-size: 3.5rem; color: white; text-shadow: 3px 3px 10px var(--pink); }
+
+        /* Page 2 Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            background-image: var(--heart-bg);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .photo-card:hover { transform: scale(1.03); }
+
+        .photo-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 4px solid white;
+        }
+
+        .one-word {
+            margin-top: 10px;
+            font-weight: bold;
+            color: var(--pink);
+            background: rgba(255,255,255,0.8);
+            display: inline-block;
+            padding: 2px 15px;
+            border-radius: 20px;
+        }
+
+        /* Page 3 Letter */
+        .letter {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 30px;
+            text-align: left;
+            line-height: 1.8;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 2px solid var(--pink);
+        }
+
+        /* Music Player */
+        .music-box {
+            position: fixed;
+            bottom: 20px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <button onclick="showPage('page1')">Welcome ✨</button>
+        <button onclick="showPage('page2')">Memories 📸</button>
+        <button onclick="showPage('page3')">My Letter 💌</button>
+    </nav>
+
+    <div id="page1" class="page active">
+        <div class="hero">
+            <h1>HAPPY BIRTHDAY TO MY BESTIE ANUPRIYA 💖</h1>
+            <p style="font-size: 1.5rem; color: #d81b60;">You are the reason I BELIEVE IN FRIENDSHIP! 😊</p>
+        </div>
+    </div>
+
+    <div id="page2" class="page">
+        <h2 style="color: var(--pink);">FOR Beautiful GIRL ✨</h2>
+        <div class="gallery-grid">
+            <div class="photo-card">
+                <img src="img1.jpg" alt="Bestie">
+                <div class="one-word">Radiant</div>
+            </div>
+            <div class="photo-card">
+                <img src="img2.jpg" alt="Bestie">
+                <div class="one-word">Graceful</div>
+            </div>
+            <div class="photo-card">
+                <img src="img3.png" alt="Bestie">
+                <div class="one-word">Sunshine</div>
+            </div>
+            <div class="photo-card">
+                <img src="img4.png" alt="Bestie">
+                <div class="one-word">Angelic</div>
+            </div>
+            <div class="photo-card">
+                <img src="img5.jpg" alt="Bestie">
+                <div class="one-word">Beautiful</div>
+            </div>
+            <div class="photo-card">
+                <img src="img6.jpg" alt="Bestie">
+                <div class="one-word">Kind</div>
+            </div>
+            <div class="photo-card">
+                <img src="img7.jpg" alt="Bestie">
+                <div class="one-word">Unique</div>
+            </div>
+            <div class="photo-card">
+                <img src="img8.jpg" alt="Bestie">
+                <div class="one-word">Eternal</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="page3" class="page">
+        <div class="letter">
+            <h2 style="text-align: center; color: var(--pink);">🎊 HAPPY BIRTHDAY to My One and Only Bestie! 🎊</h2>
+            <p>Happy Birthday to the most amazing, beautiful, and extraordinary person in my life! 💕 Today is a celebration of you — your smile, your heart, your laugh, your kindness, your strength, and everything that makes you the incredible human you are! 🌟 You are not just my best friend — you’re the person who makes my heart feel full every single day. The reason I smile without even trying 😂, the reason my days feel brighter ☀️, and the reason I believe in magic ✨.</p>
+            <p>From the very first moment we became friends, I knew our connection was something special 💫. You understand me in a way no one else does 🤗 — you listen, you laugh with me, you pick me up when I’m down, and you celebrate with me when things are good. Every memory with you is a treasure 📸: the late-night talks 🌙, the inside jokes 🤣 that only we could ever understand, the times we laughed until we cried 😭😂, and the little moments that turned into unforgettable memories 💖.</p>
+            <p>You are kind beyond words 💛, strong beyond measure 💪, and your heart is so full of love that everyone around you feels it ❤️. Your smile lights up entire rooms 😁, your energy feels like sunshine ☀️, and your presence makes life better just by existing 🌷. I am so blessed to have you in my life, and I am so grateful for every second we've shared together 🤝.</p>
+            <p>Today, I want you to know you deserve everything wonderful in this world 🎁 — love that lifts you up 💗, joy that fills your heart 💕, success that makes you proud 🎓, dreams that come true 🌈, and laughter that never ends 😄. I hope this year brings you beautiful surprises 🎉, exciting adventures ✈️, unforgettable moments 🥳, and happiness that spreads like glitter ✨.</p>
+            <p>Thank you for being my best friend, my forever person, my heart’s home, and the one who makes every day feel a little bit brighter 😊. I promise to always stand by your side — to laugh with you 😂, to hold your hand 🤝, to support you 🧡, to cheer for you 📣, and to love you endlessly 💞.</p>
+            <p>I want us to stay best friends forever and ever — no matter where life takes us 🌍💫, no matter how many birthdays come and go 🎂🎈, and no matter what the world throws our way. You are my forever friend, and I’m so lucky to have you in my life 💖.</p>
+            <p style="text-align: center; font-weight: bold;">Happy birthday, beautiful! 🎂🎁🎉 ✨🌸🎀</P>
+            <p style="text-align: center; font-weight: bold;"> FROM EBENEZER ✨🌸🎀</p>
+
+        </div>
+    </div>
+
+    <div class="music-box">
+        <span>🎵 Happy Birthday Music</span>
+        <audio id="bday-music" controls loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            document.getElementById('bday-music').play();
+        }
+    </script>
+</body>
+</html>
